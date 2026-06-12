@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
-main.py — Entry point for the Project Management CLI Tool.
+
 
 Usage:
-    python main.py user add --name "Alice" --email alice@example.com
+    python main.py user add --name "amina" --email amina@example.com
     python main.py project add --name "Sprint 1" --owner u-abc123
     python main.py task add --project p-xyz789 --title "Write tests"
     python main.py --help
@@ -22,19 +22,19 @@ from commands import (
 
 
 def build_parser() -> argparse.ArgumentParser:
-    """
-    Construct and return the top-level argument parser with all sub-commands.
+    """Build and return the top-level argument parser with all sub-commands.
+
 
     Returns:
         argparse.ArgumentParser: The fully configured parser.
     """
     parser = argparse.ArgumentParser(
         prog="pm",
-        description="📋  Project Management CLI Tool",
+        description="  Project Management CLI Tool",
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog="""
 Examples:
-  python main.py user add --name "Alice" --email alice@example.com
+  python main.py user add --name "amina" --email amina@example.com
   python main.py user list
   python main.py project add --name "Sprint 1" --owner <user_id>
   python main.py project list --user <user_id>
@@ -162,7 +162,7 @@ DISPATCH = {
 
 
 def main():
-    """Parse arguments, initialize the store, and dispatch to the handler."""
+    
     parser = build_parser()
     args = parser.parse_args()
 

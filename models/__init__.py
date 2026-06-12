@@ -1,4 +1,4 @@
-"""Models package — User, Project, Task."""
+"""Models package - User, Project, Task."""
 from .user import User
 from .project import Project
 from .task import Task

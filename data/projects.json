@@ -1,0 +1,13 @@
+{
+  "p-fc8fcd": {
+    "project_id": "p-fc8fcd",
+    "name": "Sprint 1",
+    "description": "",
+    "owner_id": "u-3b0a0c",
+    "task_ids": [
+      "t-da20e6"
+    ],
+    "created_at": "2026-06-12T12:03:08.257383",
+    "status": "active"
+  }
+}
